@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mizanur Rahman · educator portfolio</title>
+  <!-- Google Fonts + Font Awesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- PRELOADER (premium touch) -->
+  <div id="preloader">
+    <div class="loader-glow"></div>
+    <div class="loader-text">M<span></span></div>
+  </div>
+
+  <!-- FLOATING SHAPES BACKGROUND (canvas) -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- STICKY NAVBAR (glassmorphism) -->
+  <nav class="navbar glass" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">Mizan<span>.</span></a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#why-choose" class="nav-link">Why me</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <!-- HERO SECTION -->
+    <section id="home" class="section hero">
+      <div class="hero-content">
+        <span class="hero-greeting">👋 welcome, I'm</span>
+        <h1 class="hero-title">Md. Mizanur <span class="gradient-text">Rahman</span></h1>
+        <div class="hero-typing">
+          <span class="static-text">I'm a </span><span class="dynamic-text" id="typing"></span>
+        </div>
+        <p class="hero-tagline">Chemistry Graduate | Educator | Skill Developer</p>
+        <div class="hero-buttons">
+          <a href="#about" class="btn btn-primary glow-btn"><i class="fas fa-user"></i> About Me</a>
+          <a href="#contact" class="btn btn-outline"><i class="fas fa-paper-plane"></i> Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-scroll-indicator">
+        <span></span>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION (with counters) -->
+    <section id="about" class="section about">
+      <div class="container">
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>I'm Md. Mizanur Rahman, currently performing a government job in a reputed Polytechnic Institute of Bangladesh. I have completed my B.Sc. (Honors) and M.Sc. in Chemistry. I am passionate about teaching and helping students build strong academic and practical skills.</p>
+          </div>
+          <div class="about-counters reveal">
+            <div class="counter-item">
+              <i class="fas fa-chalkboard-teacher"></i>
+              <span class="counter" data-target="8">0</span><span>+</span>
+              <p>Years of Teaching</p>
+            </div>
+            <div class="counter-item">
+              <i class="fas fa-book-open"></i>
+              <span class="counter" data-target="12">0</span><span>+</span>
+              <p>Subjects Taught</p>
+            </div>
+            <div class="counter-item">
+              <i class="fas fa-users"></i>
+              <span class="counter" data-target="500">0</span><span>+</span>
+              <p>Students Guided</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION (cards) -->
+    <section id="services" class="section services">
+      <div class="container">
+        <h2 class="section-title">My Teaching <span class="gradient-text">Services</span></h2>
+        <div class="services-grid">
+          <!-- card 1 -->
+          <div class="service-card glass card-hover reveal">
+            <div class="card-icon"><i class="fas fa-pencil-alt"></i></div>
+            <h3>Primary Level <span>(1-5)</span></h3>
+            <ul class="subject-list">
+              <li>Mathematics</li><li>Bangla</li><li>English</li>
+            </ul>
+          </div>
+          <!-- card 2 -->
+          <div class="service-card glass card-hover reveal">
+            <div class="card-icon"><i class="fas fa-flask"></i></div>
+            <h3>Secondary Level <span>(6-10)</span></h3>
+            <ul class="subject-list">
+              <li>Mathematics</li><li>Science</li><li>Higher Math</li><li>Physics</li>
+            </ul>
+          </div>
+          <!-- card 3 -->
+          <div class="service-card glass card-hover reveal">
+            <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+            <h3>Skill Development</h3>
+            <ul class="subject-list">
+              <li>English Speaking (Online)</li><li>Computer Skill</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION (animated bars) -->
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+        <div class="skills-wrapper">
+          <div class="skill-item reveal">
+            <span class="skill-name">Classroom Management</span>
+            <div class="progress-bar"><div class="progress-fill" data-width="95"></div></div>
+          </div>
+          <div class="skill-item reveal">
+            <span class="skill-name">Student Psychological Counseling</span>
+            <div class="progress-bar"><div class="progress-fill" data-width="88"></div></div>
+          </div>
+          <div class="skill-item reveal">
+            <span class="skill-name">Mathematics Teaching</span>
+            <div class="progress-bar"><div class="progress-fill" data-width="92"></div></div>
+          </div>
+          <div class="skill-item reveal">
+            <span class="skill-name">Science Teaching</span>
+            <div class="progress-bar"><div class="progress-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item reveal">
+            <span class="skill-name">Communication Skills</span>
+            <div class="progress-bar"><div class="progress-fill" data-width="85"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE ME (feature boxes) -->
+    <section id="why-choose" class="section why-choose">
+      <div class="container">
+        <h2 class="section-title">Why <span class="gradient-text">Choose Me</span></h2>
+        <div class="features-grid">
+          <div class="feature-box glass reveal"><i class="fas fa-user-graduate"></i><h3>Experienced Educator</h3><p>8+ years in govt. polytechnic</p></div>
+          <div class="feature-box glass reveal"><i class="fas fa-smile"></i><h3>Student Friendly</h3><p>Easy & engaging approach</p></div>
+          <div class="feature-box glass reveal"><i class="fas fa-brain"></i><h3>Concept Based</h3><p>Clear fundamentals</p></div>
+          <div class="feature-box glass reveal"><i class="fas fa-chart-line"></i><h3>Skill Focus</h3><p>Practical development</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION (form + details) -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 class="section-title">Get in <span class="gradient-text">Touch</span></h2>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="info-item"><i class="fas fa-envelope"></i> bmmizan87@gmail.com</div>
+            <div class="info-item"><i class="fab fa-whatsapp"></i> +8801723864475</div>
+            <div class="social-links">
+              <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <form class="contact-form reveal" id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <textarea rows="4" placeholder="Your Message"></textarea>
+            <button type="submit" class="btn btn-primary glow-btn send-btn"><i class="fas fa-paper-plane"></i> Send message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <p>© Md. Mizanur Rahman — Educator | Chemistry Graduate | Skill Mentor</p>
+        <button id="backToTop" class="back-to-top" aria-label="back to top"><i class="fas fa-arrow-up"></i></button>
+      </div>
+    </footer>
+  </main>
+
+  <!-- JAVASCRIPT -->
+  <script src="script.js"></script>
+</body>
+</html>
